@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Stella 💖</title>
+<style>
+  :root{--bg:#fbe9ee;--paper:#fffaf6;--ink:#4a2433;--rose:#d94f7a;--rose-dark:#b73a63;--flap:#f3b8c9;--body:#f7cbd8}
+  @media (prefers-color-scheme:dark){:root{--bg:#2a1620;--paper:#3a2230;--ink:#fbe9ee;--rose:#ef7da1;--rose-dark:#d94f7a;--flap:#8c3a56;--body:#a14766}}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;display:flex;flex-direction:column;align-items:center;padding:28px 18px 48px}
+  h1{font-size:1.9rem;font-weight:normal;margin:8px 0 4px;text-align:center}
+  .sub{margin:0 0 28px;opacity:.8;text-align:center}
+  .envelope{position:relative;width:min(300px,80vw);height:200px;background:var(--body);border-radius:6px;cursor:pointer;border:0;padding:0;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .envelope .flap{position:absolute;left:0;top:0;width:100%;height:110px;background:var(--flap);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s ease;z-index:3}
+  .envelope .heart{position:absolute;left:50%;top:76px;transform:translateX(-50%);font-size:2rem;z-index:4;transition:opacity .3s}
+  .envelope.open .flap{transform:rotateX(180deg);z-index:0}
+  .envelope.open .heart{opacity:0}
+  .envelope:focus-visible,.again:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+  .hint{margin-top:18px;color:var(--rose-dark);font-style:italic}
+  .letter{display:none;max-width:560px;width:100%;margin-top:28px;background:var(--paper);border-radius:10px;padding:28px 24px;box-shadow:0 8px 24px rgba(0,0,0,.14);line-height:1.7;font-size:1.08rem}
+  .letter.show{display:block;animation:rise .8s ease both}
+  .letter p{margin:0 0 1.1em}
+  .letter .to{font-size:1.3rem;color:var(--rose-dark)}
+  .letter .sign{text-align:center;font-size:1.2rem;margin:1.4em 0 0;color:var(--rose-dark)}
+  @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.letter.show{animation:none}.envelope .flap{transition:none}}
+</style>
+</head>
+<body>
+<audio id="music" src="musique.mp3" loop preload="auto"></audio>
+
+<h1>Pour toi, Stella 💖</h1>
+<p class="sub">J'ai écrit ça juste pour toi…</p>
+
+<button class="envelope" id="env" aria-label="Ouvrir ton mot">
+  <div class="flap"></div>
+  <div class="heart">💌</div>
+</button>
+<div class="hint" id="hint">Touche l'enveloppe pour l'ouvrir</div>
+
+<article class="letter" id="letter">
+  <p class="to">Stella,</p>
+  <p>Je ne sais même pas par où commencer pour t’expliquer tout ce que tu représentes pour moi. Il y a des personnes qui arrivent dans notre vie sans prévenir et qui finissent par y prendre une place qu’on n’aurait jamais imaginée. Et toi, ma copine, tu fais partie de ces personnes. Tu as cette façon bien à toi de rendre les choses plus belles, de me faire du bien sans forcément t’en rendre compte et de me donner le sourire simplement en étant là.</p>
+  <p>J’aimerais tellement que tu puisses te voir à travers mes yeux, ne serait-ce qu’une seule fois. Tu comprendrais sûrement pourquoi je tiens autant à toi, pourquoi je fais autant attention à toi et pourquoi ton bonheur est devenu quelque chose qui me tient énormément à cœur. Tu as tellement de belles choses en toi, ma Stella d’amour, et j’espère sincèrement que personne ne te fera un jour oublier la personne formidable que tu es.</p>
+  <p>Je veux être cette personne qui pense à prendre de tes nouvelles, même quand les journées sont chargées. Celle qui remarque quand quelque chose ne va pas, même lorsque tu essaies de le cacher. Celle qui t’envoie un message juste pour savoir comment tu vas ou pour te rappeler que tu es importante. Je veux que tu puisses venir me parler de tout et de rien, sans jamais avoir peur de me déranger. Tu n’auras jamais besoin de trouver une excuse pour me parler, parce que je serai toujours heureux de recevoir un message de toi.</p>
+  <p>Et puis, je suis capable de tellement de petites choses juste pour te faire plaisir. Je serais même le genre de personne à garder quelque chose qui vient de toi, une photo de toi dans mon portefeuille ou à en mettre une dans la coque de mon téléphone, si tu le voulais, ou même à porter un petit bracelet qui me ferait penser à toi. Pas parce que j’en ai besoin pour me souvenir de toi, mais parce que tu es une personne dont je suis fier d’avoir croisé le chemin et que j’aimerais avoir un petit quelque chose qui me fasse penser à toi partout où je vais.</p>
+  <p>Je veux aussi que tu saches que tu n’as pas besoin d’aller bien pour que je sois là. Tu as le droit d’avoir des journées sans, de pleurer, de douter de toi, de ne pas savoir quoi faire ou même de ne pas avoir envie de parler. Je ne veux pas seulement connaître la fille qui sourit et qui rigole. Je veux aussi être présent dans les moments où tu te sens moins bien. Tu n’as pas à toujours être forte, et surtout, tu n’as pas à tout garder pour toi.</p>
+  <p>Je voudrais pouvoir t’enlever toutes les pensées qui te font du mal, toutes les petites choses qui te font douter de toi et toutes les peines que tu gardes parfois au fond de toi. Je sais que je ne peux pas régler tous tes problèmes, mais si je peux au moins te permettre de souffler, de sourire un peu ou de te sentir moins seule, alors j’aurai déjà l’impression d’avoir fait quelque chose de bien.</p>
+  <p>Je veux qu’on continue à accumuler des souvenirs, même les plus insignifiants. Nos conversations qui n’en finissent plus, nos délires parfois incompréhensibles, nos petites habitudes, nos discussions sérieuses comme celles qui ne veulent absolument rien dire. Je veux qu’on puisse repenser à tout ça dans quelques années et sourire en se disant qu’on a vécu tellement de belles choses.</p>
+  <p>Et surtout, je ne veux jamais que tu aies l’impression de devoir mériter mon affection. Je tiens à toi pour la personne que tu es, avec tes qualités, tes défauts, tes petites habitudes et même tes moments où tu es un peu insupportable. Tu n’as pas besoin de changer quoi que ce soit pour avoir de l’importance à mes yeux.</p>
+  <p>Je ne sais pas ce que l’avenir nous réserve, ni où la vie nous emmènera, mais j’espère vraiment que, peu importe les changements, on gardera toujours cette complicité qui nous unit. J’espère qu’on sera encore là l’un pour l’autre dans les années à venir, qu’on continuera à se raconter nos vies et qu’on aura encore des centaines de raisons de rire ensemble.</p>
+  <p>Si un jour tu as l’impression de ne compter pour personne, je veux que tu te souviennes qu’il existe quelqu’un qui pense à toi, qui s’inquiète pour toi, qui souhaite te voir réussir et qui veut sincèrement te voir heureuse. Et cette personne, c’est moi. Je ne veux pas que tu aies à te demander si tu peux compter sur moi. Je veux que tu le saches, tout simplement, ma copine.</p>
+  <p>Je pourrais continuer pendant des heures à essayer de trouver les mots justes, mais je crois que le plus important est de te dire merci. Merci pour ta présence, pour ta gentillesse, pour tous ces petits moments qui ont fini par représenter énormément pour moi. Merci de m’accorder une place dans ta vie et de me permettre de partager un petit bout de la tienne.</p>
+  <p>Je ne sais pas si tu te rends compte de la chance que j’ai de pouvoir t’appeler ma meilleure amie, mais moi, je la mesure énormément. Je tiens à toi plus que je ne saurais te l’expliquer, ma Stella d’amour, et je ne voudrais pour rien au monde que tu oublies à quel point tu es importante.</p>
+  <p>Alors prends soin de toi, crois en toi, souris autant que possible et ne laisse jamais personne te faire croire que tu ne mérites pas le meilleur. Et si un jour tu l’oublies, je serai là pour te le rappeler autant de fois qu’il le faudra.</p>
+  <p>Je t’aime énormément, ma copine, ma Stella d’amour. J’espère que tu garderas toujours une petite place pour moi dans ta vie, parce que toi, tu en as une immense dans la mienne. 💖</p>
+  <p class="sign">Voilà, je t’aiimmmeeeee 🫶🏼</p>
+</article>
+
+<script>
+  var env=document.getElementById('env'),letter=document.getElementById('letter'),
+      hint=document.getElementById('hint'),music=document.getElementById('music');
+  env.addEventListener('click',function(){
+    env.classList.add('open');
+    hint.style.display='none';
+    setTimeout(function(){letter.classList.add('show');letter.scrollIntoView({behavior:'smooth',block:'start'});},450);
+    music.play().catch(function(){});
+  });
+</script>
+</body>
+</html>
